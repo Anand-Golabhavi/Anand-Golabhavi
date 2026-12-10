@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Anand 👋
 
-<!--
-**Anand-Golabhavi/Anand-Golabhavi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👨‍💻 About Me
+- 🌱 Currently learning programming.
+- 🐍 Exploring Python and Java.
+- 📚 Practising Data Structures and Algorithms.
+- 🚀 Interested in building projects.
+- 🛠️ Exploring tools and technologies.
+
+### 🛠️ Technologies I'm Learning
+- Python
+- Java
+- C
+- HTML
+- Git & GitHub
+
+### 🎯 My Goals
+- Improve my coding skills.
+- Build real-world projects.
+- Become a Software Developer.
+- 📚 Keep learning and growing as a developer.
+
+### 📫 Connect With Me
+- GitHub: [My Profile](https://github.com/Anand-Golabhavi)
+
+### 📫 Connect With Me
+
+- 📧 Email: anandglv19@gmail.com
+
+---
+
+### 🙏 Thanks for Visiting My Profile!
+
+⭐ Feel free to explore my repositories and follow my learning journey.
+
+
+
